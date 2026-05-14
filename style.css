@@ -2,16 +2,16 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-    --black:    #09070a;
-    --deep:     #120d14;
-    --surface:  #1a1220;
-    --card:     #1f1628;
-    --border:   #2e2038;
-    --red:      #c41230;
-    --red-dim:  #8b0d22;
-    --red-glow: rgba(196, 18, 48, 0.25);
-    --gold:     #c9a84c;
-    --gold-dim: #8a6e28;
+    --black:    #000000;
+    --deep:     #0f0f0f;
+    --surface:  #1a1a1a;
+    --card:     #1f1f1f;
+    --border:   #333333;
+    --red:      #ff0033;
+    --red-dim:  #cc0029;
+    --red-glow: rgba(255, 0, 51, 0.4);
+    --gold:     #ffd700;
+    --gold-dim: #cc9900;
     --cream:    #f2ece2;
     --muted:    #7a6a7a;
     --serif:    'Playfair Display', 'Georgia', serif;
