@@ -1,0 +1,12 @@
+{
+  "name": "tango-ders-mufredat",
+  "version": "1.0.0",
+  "description": "Tango ders müfredatı web uygulaması",
+  "scripts": {
+    "start": "http-server -p 8080 -o"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
